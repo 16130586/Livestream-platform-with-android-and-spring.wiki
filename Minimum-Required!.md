@@ -1,6 +1,6 @@
 Setup môi trường cần thiết bao gồm:
-    + Redis server - open port: 6379
-    + Mysql server - open port: 3306
+1.   Redis server - open port: 6666
+2.   Mysql server - open port: 7777 
 -> Cài đặt nhanh gọn và dễ tương thích với docker
 -> Tải Docker cho win tại: https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe
 - Sau khi tải vài cài đặt xong mở cmd: và gõ `docker run hello-world` , nếu hiện thông báo thành công thì tiếp tục các bước sau, nếu không thì cầu nguyện với trời!
