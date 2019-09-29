@@ -8,7 +8,7 @@ Setup môi trường cần thiết bao gồm:
 3.   Elastic search - open port: 9200, 9300
 4.   Kibana - open port: 5601 (localhost:5601)
 5.   Logstash - open port: 3232, 5043, 5044, 9600
-Sử dụng docker-compose để setup môi trường
+* Sử dụng docker-compose để setup môi trường
 * Required - first run
     + Trước tiên enable share drive( nếu W10 thì thanh setting, click trái vào Docker Desktop -> chọn settings -> share drives -> tick vào drive nào chứa thư mục gốc của project -> apply -> nhập credentials)
     + Mở cmd, chuyển working directory đến thư mục gốc của project
