@@ -73,6 +73,9 @@
         event_id: 'id',
         onwer_id: 'o_id',
         date: '1/1/1 6pm'
+        message: {
+            .... will discusslater
+        }
     }
 }
 ```
