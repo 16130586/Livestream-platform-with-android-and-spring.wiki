@@ -19,6 +19,7 @@
 # onDelete
 
 ![alt text](/data/img/node_broker/onDelete.png)
+<img src="/data/img/node_broker/onDelete.png" />
 
 - the NB send the delete event to worker
 - the worker send the finish message back to NB then kill itself
