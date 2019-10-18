@@ -18,7 +18,7 @@
 
 # onDelete
 
-![alt text](/data/img/node_broker/onDelete.png)
+![alt text](./data/img/node_broker/onDelete.png)
 <img src="data/img/node_broker/onDelete.png" />
 
 - the NB send the delete event to worker
