@@ -11,7 +11,7 @@
 
 # onCreate
 
-![alt text](/data/img/node_broker/onCreate.png)
+![alt text](./data/img/node_broker/onCreate.png)
 
 - NB creates a process with an owner id to receive and handle the message that sent to that id
 - The process has a count down function, it will kill itself and send a notify to NB if no REPLY event when the cooldown end
@@ -19,14 +19,13 @@
 # onDelete
 
 ![alt text](./data/img/node_broker/onDelete.png)
-<img src="data/img/node_broker/onDelete.png" />
 
 - the NB send the delete event to worker
 - the worker send the finish message back to NB then kill itself
 
 # onReply
 
-![alt text](/data/img/node_broker/onReply.png)
+![alt text](./data/img/node_broker/onReply.png)
 
 - When the event `onReply` recieved by the worker, the worker reset the cool down time
 - The worker handle the data (format, check valid, etc..) then send it back to NB
