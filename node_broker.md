@@ -33,7 +33,13 @@
 - If the socket is disconnected, the NB send the topic `M_ERROR` to the Kafka
 - If the cooldown is end, the worker will trigger the `onDestroy()`, kill itself then send a message back to NB
 
-# Dataformat
+# onError
+
+![alt text](./data/img/node_broker/onError.png)
+
+- When socket client is dissconected some how, but the NB still receiving the message, the node send the reply into the topic `M_ERROR` to stop sending message to that socket client id 
+
+# Dataformat (example, change latger)
 
 ## onCreate
 
